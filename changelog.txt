@@ -1,0 +1,120 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.4.11
+Date: 2026-12-29
+  Bugfixes:
+    - Where the complex stood on ore, the cursor chose the ore, and the window could not be opened there.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.10
+Date: 2026-12-29
+  Changes:
+    - Five lorries instead of eight. They load and unload in about a second and keep moving, spread over the whole way, also when nothing is burned.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.9
+Date: 2026-12-29
+  Changes:
+    - The complex in the hand is a light picture now. The ground is checked once, at the click, and not all the time.
+    - When something is in the way, a message says what it is and red frames show where.
+    - Shift-click in a forest places a ghost and marks the trees for robots.
+    - The window shows whether the train with fuel is still fetching it, is being loaded or is on its way.
+  Bugfixes:
+    - The window said that it was looking for a train while the train with fuel was already coming.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.8
+Date: 2026-12-29
+  Changes:
+    - New picture of the item, on a steel plate.
+    - With Pyanodon the item stands in the same row as the burner, wherever other mods have moved it.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.7
+Date: 2026-12-29
+  Changes:
+    - A cover picture, a full description and the MIT license. No gameplay changes.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.6
+Date: 2026-12-29
+  Changes:
+    - A train that found no way to the complex is checked again every minute, so it leaves by itself once the rails are repaired.
+    - When the complex is taken down, a large stock of solid fuel stays in chests instead of being spilled on the ground.
+    - Hidden items and fluids do not count as fuel.
+    - The pollution setting of the map explains its numbers.
+    - A message when a train with leftovers went down to its underground depot because the complex had no room.
+  Bugfixes:
+    - Trains of Underground Train Depot were never called.
+    - Trains were called without fuel when a little heat was left in the furnaces.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.5
+Date: 2026-12-28
+  Bugfixes:
+    - The concrete blocks of the thick pipe stood on the rails of the fuel track.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.4
+Date: 2026-12-28
+  Changes:
+    - New hoses between the pumps and the tank wagons, with bands in the color of the fluid; the old ones could not be seen.
+  Bugfixes:
+    - The fuel hatch no longer shows the blinking "no logistic network" sign: without robots it is an ordinary chest.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.3
+Date: 2026-12-28
+  Changes:
+    - New picture of the technology, in the style of the other technologies.
+  Bugfixes:
+    - The upper part of the cranes was drawn under the portal.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.2
+Date: 2026-12-28
+  Bugfixes:
+    - After an update of the mod the cranes were invisible until the next train came.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.1
+Date: 2026-12-28
+  Changes:
+    - New cranes: a portal on rails with an upper part that turns between the train and the bunkers.
+    - New pictures for the item and the technology.
+    - The item lies next to the incinerator of Pyanodon.
+    - The fuel pipe goes through an opening in the wall to a pump; pipes no longer end in the air.
+    - Smoke and steam are easier to see and change slowly; no more red lamps in the chimneys and on the flares.
+    - The barriers open earlier.
+    - The log shows what a called train is doing: waiting for its turn, on the way, no path, manual control.
+  Bugfixes:
+    - Lorries were hidden under the ramp of the viaduct.
+    - The waste always piled up in the same bunker.
+---------------------------------------------------------------------------------------------------
+Version: 0.4.0
+Date: 2026-12-28
+  Major Features:
+    - Cybersyn support: trains that stand in a Cybersyn depot with leftovers are called to the complex, and the fuel station orders through Cybersyn.
+    - With both LTN and Cybersyn in the game the window has a switch; every complex works with one of them.
+    - Network signal and mask for every track when the complex works with Cybersyn.
+  Changes:
+    - LTN is no longer required, either of the two mods is enough.
+---------------------------------------------------------------------------------------------------
+Version: 0.3.0
+Date: 2026-12-28
+  Major Features:
+    - New window with its own look and five tabs: overview with a camera, fuel, network and stations, do not burn, log.
+    - Log of the last 50 trains and totals: trains served, items and fluid burned, fuel used.
+    - The window shows how long the fuel lasts, what every way of delivery is doing and which trains stay in their depots because of the "do not burn" list.
+  Changes:
+    - 40 slots for items and 20 for fluids in the "do not burn" list, more appear when they are full.
+  Bugfixes:
+    - No message was sent about a train that left the moment it was empty.
+---------------------------------------------------------------------------------------------------
+Version: 0.2.0
+Date: 2026-12-28
+  Major Features:
+    - The complex is now a whole plant of 160x132 tiles with its own graphics: four furnaces, a cooling tower, flares, bunkers, tanks, viaducts and pipes.
+    - Trains come in and leave through the lower side; three tracks inside, each receiving track also holds a second waiting train. The signals inside are part of the plant.
+    - Two portal cranes and a loader that feeds the furnaces, lorries with fuel, barriers at the gates, smoke, flames and lights at night.
+    - A switch in the window swaps the sides of the entry and the exit.
+    - Idle mode: a little smoke and fire while there is nothing to burn. The level is a map setting.
+  Changes:
+    - Mixed trains are unloaded completely on the first track.
+    - Gases are burned on the flares, everything else in the furnaces.
+    - The plant cannot be rotated.
+    - A complex of version 0.1.0 is taken down when the save is loaded; the item stays on the ground where it stood.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 2026-12-28
+  Features:
+    - First version: the building with three tracks, LTN support, burning, a simple window and temporary graphics.

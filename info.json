@@ -1,0 +1,9 @@
+{
+  "name": "disposal-complex",
+  "version": "0.4.11",
+  "title": "Disposal Complex (LTN, Cybersyn)",
+  "author": "Rammster",
+  "factorio_version": "2.1",
+  "description": "A huge waste incineration plant: it calls trains that came back to an LTN or Cybersyn depot with leftover cargo, unloads them with cranes and pumps, burns the cargo and sends the trains home.",
+  "dependencies": ["base >= 2.1.21", "? LogisticTrainNetwork >= 3.5.0", "? cybersyn >= 2.0.0", "? pypostprocessing", "? pyindustry", "? pycoalprocessing", "? pyrawores", "? pypetroleumhandling", "? pyhightech", "? pyalienlife", "? pyalternativeenergy"]
+}
